@@ -12,7 +12,3 @@ VIII. Proporcionar los servicios médicos sin perspectiva de género, o sin resp
 IX. Usar el parto como recurso didáctico formativo, sin el consentimiento consciente, informado y expreso de la mujer; y
 X. No propiciar el apego precoz del niño o niña con la madre, negándole la posibilidad de cargarlo o de amamantarlo inmediatamente después de nacer sin causa médica justificada.
 Al efecto, la Secretaría de Salud del Estado deberá emitir el protocolo conducente para la acreditación e investigación de estas conductas ejecutadas por personas o instituciones sanitarias de carácter público o de índole privado, debiendo para el caso de que las conductas u omisiones sean realizadas por quienes pertenezcan al servicio público, incluir los mecanismos para dar vista al órgano interno de control.
-Título Tercero
-Del Sistema Estatal para Prevenir, Atender, Sancionar y Erradicar la Violencia contra las Mujeres
-Capítulo Primero
-Del Sistema Estatal y su integración
